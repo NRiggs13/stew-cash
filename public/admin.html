@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Admin · Stew Cash</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="login-screen" class="login-box">
+    <h1>🔒 Admin</h1>
+    <input id="password-input" type="password" placeholder="Password" />
+    <button class="primary-btn" id="login-btn">Enter</button>
+    <p id="login-error" class="error-text hidden">Wrong password</p>
+  </div>
+
+  <div id="admin-app" class="hidden">
+    <header class="topbar">
+      <h1>⚙️ Stew Cash Admin</h1>
+      <p class="subtitle">Create lines, approve bets, settle results.</p>
+    </header>
+
+    <div class="admin-section">
+      <h2>Earnings</h2>
+      <div id="stats-container"><p class="loading">Loading…</p></div>
+    </div>
+
+    <div class="admin-section">
+      <h2>New line</h2>
+      <div class="form-row">
+        <input id="new-title" placeholder="Spikeball: Seth vs Wyatt" />
+      </div>
+      <div class="form-row">
+        <input id="new-side-a" placeholder="Side A name (e.g. Seth)" />
+        <input id="new-side-b" placeholder="Side B name (e.g. Wyatt)" />
+      </div>
+      <div class="form-row">
+        <input id="new-commission" placeholder="Commission % (default 5)" type="number" />
+        <input id="new-max-bet" placeholder="Max bet $ (optional)" type="number" />
+      </div>
+      <button class="primary-btn" id="create-line-btn">Post Line</button>
+      <p id="create-error" class="error-text hidden"></p>
+    </div>
+
+    <div class="admin-section">
+      <h2>Pending bets (need your Venmo confirmation)</h2>
+      <div id="pending-container"><p class="loading">Loading…</p></div>
+    </div>
+
+    <div class="admin-section">
+      <h2>Open lines</h2>
+      <div id="open-lines-container"></div>
+    </div>
+
+    <div class="admin-section">
+      <h2>Settled lines &amp; payouts</h2>
+      <div id="settled-lines-container"></div>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

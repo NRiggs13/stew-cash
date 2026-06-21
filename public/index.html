@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Stew Cash</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>🏆 Stew Cash</h1>
+    <p class="subtitle">Pick a side. Venmo to lock it in. Nick approves, then you're live.</p>
+    <button id="my-bets-btn" class="link-btn">Check my bets</button>
+  </header>
+
+  <main id="lines-container" class="lines-container">
+    <p class="loading">Loading lines…</p>
+  </main>
+
+  <!-- Bet modal -->
+  <div id="bet-modal" class="modal-overlay hidden">
+    <div class="modal">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <h2 id="modal-title">Place your bet</h2>
+      <p id="modal-side-label" class="modal-side-label"></p>
+
+      <label>Your name</label>
+      <input id="bettor-name" type="text" placeholder="Seth" />
+
+      <label>Your Venmo handle</label>
+      <input id="venmo-handle" type="text" placeholder="@seth-something" />
+
+      <label>Amount ($)</label>
+      <input id="bet-amount" type="number" min="1" step="1" placeholder="10" />
+
+      <button id="submit-bet" class="primary-btn">Submit Bet</button>
+      <p id="modal-error" class="error-text hidden"></p>
+      <p id="modal-success" class="success-text hidden"></p>
+    </div>
+  </div>
+
+  <footer>
+    <a href="admin.html">admin</a>
+  </footer>
+
+  <!-- My bets lookup modal -->
+  <div id="my-bets-modal" class="modal-overlay hidden">
+    <div class="modal">
+      <button class="modal-close" id="my-bets-close">&times;</button>
+      <h2>Check my bets</h2>
+      <label>Your name</label>
+      <input id="lookup-name" type="text" placeholder="Seth" />
+      <label>Your Venmo handle</label>
+      <input id="lookup-venmo" type="text" placeholder="@seth-something" />
+      <button id="lookup-btn" class="primary-btn">Look up</button>
+      <div id="lookup-results"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
